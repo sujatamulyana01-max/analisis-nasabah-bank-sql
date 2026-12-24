@@ -1,0 +1,6 @@
+cara,ditinjau,bermasalah_tertangkap,di_rekening_di_bawah_1_tahun,di_rekening_1_tahun_atau_lebih
+"aturan: pernah minus, atau cadangan di bawah 2 kali cicilan",52,22,3,19
+"regresi logistik, 13 sinyal",52,26,8,18
+"random forest, 13 sinyal",52,21,5,16
+"gradient boosting, 13 sinyal",52,24,5,19
+semua pinjaman 1997-1998,354,30,11,19

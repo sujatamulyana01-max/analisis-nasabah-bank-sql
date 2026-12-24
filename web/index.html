@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pinjaman Mana yang Perlu Ditinjau?</title>
+<meta name="description" content="Halaman interaktif: satu aturan dari riwayat saldo menangkap 49 dari 76 pinjaman bermasalah sebelum uangnya cair.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ff9dba'/%3E%3Ccircle cx='9' cy='20' r='5'/%3E%3Ccircle cx='23' cy='20' r='5' fill='%23fff'/%3E%3Cpath d='M16 5v22' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="gaya.css">
+<script src="titik.js" defer></script>
+</head>
+<body>
+<header class="lebar atas">
+  <h1>Pinjaman mana yang perlu ditinjau?</h1>
+  <p>Dari 682 pinjaman di sebuah bank, 76 berakhir bermasalah. Satu aturan dari riwayat saldo menangkap 49 di antaranya sebelum uangnya cair.</p>
+</header>
+<main>
+  <section class="bidang">
+    <div class="lebar">
+      <h2>Geser batasnya</h2>
+      <p class="catatan">Setiap titik adalah satu pinjaman, dan yang hitam berakhir bermasalah. Makin ke kiri, makin tipis cadangannya: saldo terendah rekening itu selama 90 hari sebelum meminjam, dibanding cicilannya.</p>
+      <p class="batas"><label for="batas">Tinjau kalau cadangannya di bawah</label> <output for="batas">2 kali cicilan</output></p>
+      <div class="kotak">
+        <svg class="titik" role="img" aria-label="Sebaran 682 pinjaman menurut cadangan saldo. Pinjaman bermasalah menumpuk di sisi kiri, tempat cadangannya paling tipis."></svg>
+        <input id="batas" type="range" min="0" step="any" aria-valuetext="2 kali cicilan">
+        <div class="tip" hidden><b></b><span></span></div>
+      </div>
+      <p class="kunci"><span><i class="hitam"></i>Bermasalah</span> <span><i class="putih"></i>Lancar</span></p>
+      <dl class="angka">
+        <div><dt>pinjaman ditinjau</dt><dd data-isi="ditinjau">93 dari 682</dd></div>
+        <div><dt>yang bermasalah tertangkap</dt><dd data-isi="tertangkap">49 dari 76</dd></div>
+        <div><dt>peminjam lancar ikut tertahan</dt><dd data-isi="tertahan">44</dd></div>
+      </dl>
+      <p class="catatan" data-isi="acak">Kalau 93 pinjaman itu dipilih acak, hanya sekitar 10 yang bermasalah akan tertangkap.</p>
+      <p class="tersembunyi" aria-live="polite" data-isi="ringkas"></p>
+      <details>
+        <summary>Semua batas sebagai tabel</summary>
+        <div class="gulir"><table class="semua-batas">
+          <thead><tr><th scope="col">Batas</th><th scope="col">Ditinjau</th><th scope="col">Bermasalah tertangkap</th><th scope="col">Lancar ikut tertahan</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </details>
+      <noscript><p class="catatan">Grafik ini butuh JavaScript. Angka utamanya ada di README repositori.</p></noscript>
+    </div>
+  </section>
+
+  <div class="lebar isi">
+    <section>
+    <h2>Kenapa cadangan saldo?</h2>
+    <div>
+    <p>Tiga belas sinyal diuji dengan cara yang sama. Angkanya menjawab satu pertanyaan: kalau diambil satu pinjaman bermasalah dan satu yang lancar, seberapa sering sinyal itu menunjuk yang benar? Nilai 50% sama dengan melempar koin.</p>
+    <table class="sinyal">
+      <thead><tr><th scope="col">Sinyal sebelum pinjaman cair</th><th scope="col">Memilih <span>1993–1996</span></th><th scope="col">Menguji <span>1997–1998</span></th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p>Saldo terendah saja, tanpa dibagi cicilan, hampir sama tajamnya. Jadi yang penting bukan rumusnya, melainkan seberapa dekat saldo itu ke nol dalam tiga bulan terakhir.</p>
+    </div>
+    </section>
+
+    <section>
+    <h2>Lebih tepat dari patokan 30%</h2>
+    <div>
+    <p>Patokan yang umum dipakai adalah cicilan maksimal 30% dari uang masuk. Di data ini, patokan itu menangkap lebih sedikit, dan menahan hampir dua kali lebih banyak peminjam yang lancar.</p>
+    <table class="aturan">
+      <thead><tr><th scope="col">Tinjau kalau</th><th scope="col">Ditinjau</th><th scope="col">Bermasalah tertangkap</th><th scope="col">Lancar tertahan</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    </div>
+    </section>
+
+    <section>
+    <h2>Kuat di rekening lama, lemah di rekening baru</h2>
+    <div>
+    <p>Rekening yang belum setahun belum punya cukup riwayat saldo. Untuk kelompok itu bank butuh bukti lain, misalnya slip gaji.</p>
+    <div class="umur"></div>
+    </div>
+    </section>
+
+    <section>
+    <h2>Kenapa bukan machine learning?</h2>
+    <div>
+    <p>Tiga model dilatih dengan semua sinyal di pinjaman 1993–1996, lalu diadu dengan aturan ini di pinjaman 1997–1998. Jatahnya sama, 52 peninjauan. Model hanya unggul di rekening yang belum setahun. Di rekening yang lebih tua, aturan ini sudah menangkap semuanya.</p>
+    <table class="model">
+      <thead><tr><th scope="col">Bermasalah yang tertangkap</th><th scope="col">Rekening 1 tahun atau lebih</th><th scope="col">Rekening di bawah 1 tahun</th></tr></thead>
+      <tbody>
+        <tr class="dipakai"><th scope="row">Aturan ini</th><td>19 dari 19</td><td>3 dari 11</td></tr>
+        <tr><th scope="row">Regresi logistik</th><td>18 dari 19</td><td>8 dari 11</td></tr>
+        <tr><th scope="row">Gradient boosting</th><td>19 dari 19</td><td>5 dari 11</td></tr>
+        <tr><th scope="row">Random forest</th><td>16 dari 19</td><td>5 dari 11</td></tr>
+      </tbody>
+    </table>
+    </div>
+    </section>
+
+    <section>
+    <h2>Satu sinyal yang terlalu bagus</h2>
+    <div>
+    <p>Dari 145 pinjaman di rekening yang punya pengguna kedua, tidak satu pun bermasalah. Sinyal ini tetap tidak dipakai, karena bank tidak mencatat kapan pengguna kedua itu ditambahkan. Bisa saja baru setelah pinjamannya cair.</p>
+    </div>
+    </section>
+
+    <section>
+    <h2>Yang perlu diingat</h2>
+    <div>
+    <ul>
+      <li>Ini aturan untuk meninjau, bukan menolak. Hampir separuh yang ditinjau ternyata lancar.</li>
+      <li>Datanya dari satu bank di Ceko pada 1990-an. Yang bisa dipakai ulang adalah cara mengujinya, bukan angkanya.</li>
+      <li>Pemohon yang ditolak bank tidak ada di data, jadi aturan ini belum teruji untuk mereka.</li>
+      <li>Batas dua kali cicilan ditetapkan setelah melihat seluruh data. Di pinjaman yang benar-benar baru, hasilnya bisa sedikit lebih rendah.</li>
+    </ul>
+    <p class="tautan"><a href="https://github.com/sujatamulyana01-max/analisis-nasabah-bank-sql">SQL, metode, dan pengujiannya di GitHub</a></p>
+    </div>
+    </section>
+  </div>
+</main>
+<footer class="kaki">
+  <div class="lebar">
+    <p>Dibuat oleh Sujata Mulyana.</p>
+    <p>Data: PKDD'99 Discovery Challenge, Financial Data Set, disusun oleh Petr Berka dan Marta Sochorova, sudah dianonimkan. Penyusun data tidak mendukung atau menyetujui halaman ini. Huruf Archivo, SIL Open Font License.</p>
+  </div>
+</footer>
+</body>
+</html>

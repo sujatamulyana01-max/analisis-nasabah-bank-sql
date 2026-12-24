@@ -1,0 +1,12 @@
+no,pemeriksaan,diperiksa,bermasalah,status
+1,Nomor transaksi ganda,1056320,0,LOLOS
+2,Transaksi sebelum rekening dibuka,1056320,0,LOLOS
+3,Nominal transaksi negatif,1056320,0,LOLOS
+4,Rekening tanpa tepat satu pemilik,4500,0,LOLOS
+5,Jumlah pinjaman tidak sama dengan cicilan x tenor,682,0,LOLOS
+6,Kartu terbit sebelum rekening dibuka,892,0,LOLOS
+7,Saldo hitung ulang beda lebih dari 3 koruna (semua hari),814768,0,LOLOS
+8,Saldo hitung ulang beda lebih dari 3 koruna (hari dengan satu transaksi),594656,0,LOLOS
+9,Ciri pinjaman memakai transaksi pada atau setelah tanggal pinjaman,682,0,LOLOS
+10,Rekening berumur kurang dari 90 hari saat meminjam,682,0,LOLOS
+11,Rekening hilang atau ganda di tabel profil,4500,0,LOLOS

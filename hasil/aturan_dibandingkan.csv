@@ -1,0 +1,7 @@
+no,aturan,ditinjau,bermasalah_tertangkap,lancar_ikut_tertahan,persen_tertangkap,persen_tepat,persen_nilai_tertangkap,nilai_lancar_tertahan_juta
+1,cicilan di atas 30% uang masuk,112,32,80,42.1,28.6,53.7,17.3
+2,"pernah minus, atau cicilan di atas 30% uang masuk",128,48,80,63.2,37.5,70.3,17.3
+3,cadangan di bawah 2 kali cicilan,88,44,44,57.9,50.0,70.3,9.2
+4,"pernah minus, atau cadangan di bawah 2 kali cicilan",93,49,44,64.5,52.7,73.6,9.2
+5,nomor 4 dengan jendela 60 hari,74,45,29,59.2,60.8,67.4,6.2
+6,nomor 4 dengan jendela 30 hari,64,41,23,53.9,64.1,62.8,4.7
